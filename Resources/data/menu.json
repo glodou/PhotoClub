@@ -1,0 +1,43 @@
+[
+  {
+    "label": "Home",
+    "Page": "home"
+
+  },
+  {
+    "label": "About",
+    "Page": "about"
+
+  },
+  {
+    "label": "Login",
+    "Page": "login"
+  },
+  {
+    "label": "Register",
+    "Page": "register"
+  },
+
+  {
+    "label": "Profile",
+    "Page": "profile"
+  },
+
+  {
+    "label": "Logout",
+    "Page": "logout"
+
+  },
+
+  {
+    "label": "Home",
+    "Page": "home"
+
+  },
+  {
+
+    "label": "Home",
+    "Page": "home"
+  }
+
+]

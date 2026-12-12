@@ -1,0 +1,38 @@
+.root{
+    -fx-background-color: #E9E1D2;
+    -fx-font-family: Arial;
+}
+
+.label{
+    -fx-text-fill: #222522;
+}
+
+#home-title{
+    -fx-font-family: "Georgia";
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222522;
+}
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #222522;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+}
+
+.menu-button:hover{
+    -fx-text-fill: #9B7653;
+}
+
+.footer {
+    -fx-background-color: #D5C7B2;
+    -fx-padding: 18px;
+}
+
+.footer.label {
+    -fx-text-fill: #514638;
+    -fx-font-size: 13px;
+    -fx-font-family: Georgia;
+}
+
