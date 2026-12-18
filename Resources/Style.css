@@ -12,6 +12,11 @@
     -fx-font-size: 30px;
     -fx-font-weight: bold;
     -fx-text-fill: #222522;
+
+}
+
+.home-content{
+    -fx-background-color: #F5F1E9;
 }
 .menu-button {
     -fx-background-color: transparent;
@@ -36,3 +41,109 @@
     -fx-font-family: Georgia;
 }
 
+.about-title{
+    -fx-font-family: Garamond;
+    -fx-font-size: 38px;
+    -fx-text-fill: #333333;
+}
+
+.about-subtitle{
+    -fx-font-size: 16px;
+    -fx-text-fill: #777777;
+}
+
+.story-title {
+    -fx-font-family: Garamond;
+    -fx-font-size: 28px;
+    -fx-text-fill: #333333;
+}
+
+.story-text{
+    -fx-font-size: 18px;
+    -fx-text-fill: #555555;
+    -fx-line-spacing:5px;
+}
+
+.community-title{
+    -fx-font-family: Garamond;
+    -fx-font-size: 28px;
+    -fx-text-fill: #333333;
+}
+
+.community-text{
+    -fx-font-size: 15px;
+    -fx-text-fill: #555555;
+    -fx-line-spacing: 5px;
+}
+
+.activities-title{
+    -fx-font-family: Garamond;
+    -fx-font-size: 28px;
+    -fx-text-fill: #333333;
+
+}
+
+.activities-text {
+    -fx-font-size: 15px;
+    -fx-text-fill: #555555;
+    -fx-line-spacing: 5px;
+}
+
+.register-content{
+    -fx-background-color: #F5F1E9;
+    -fx-padding: 45px;
+    -fx-alignment: center;
+    -fx-spacing:15px;
+}
+
+.form-title{
+    -fx-font-family:Garamond;
+    -fx-font-size:36px;
+    -fx-text-fill:#333333;
+}
+
+.form-subtitle {
+    -fx-font-size:15px;
+    -fx-text-fill: #777777;
+}
+
+.form-field{
+    -fx-pref-width:320px;
+    -fx-pref-height:40px;
+    -fx-font-size:14px;
+    -fx-background-radius: 5px;
+}
+
+.form-button{
+    -fx-background-color: #9B7653;
+    -fx-text-fill: white;
+    -fx-font-size:15px;
+    -fx-padding:10px 30px;
+    -fx-cursor: hand;
+}
+
+.form-button:hover{
+    -fx-background-color:#806044;
+}
+
+.form-message{
+    -fx-font-size:14px;
+}
+
+.form-success{
+    -fx-text-fill:#39734A;
+}
+
+.form-error{
+    -fx-text-fill:#B33A3A;
+}
+
+.profile-title{
+    -fx-backround-color: #F5F1E9;
+    -fx-padding: 40px;
+}
+
+.profile-label{
+    -fx-font-size:16px;
+    -fx-text-fill: #222522;
+}

@@ -5,30 +5,20 @@ import com.google.gson.JsonParser;
 import javafx.geometry.Pos;
 import javafx.scene.layout.VBox;
 import javafx.scene.control.Label;
-import javafx.scene.layout.BorderPane;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
-
-import components.Header;
-import components.Footer;
-
-
-import java.awt.*;
 import java.io.FileReader;
 import java.io.IOException;
-import java.sql.Struct;
+
 
 
 public class HomePage {
 
-    public BorderPane getView() {
-        BorderPane root= new BorderPane();
+    public VBox getView() {
 
-        Header header= new Header();
-        root.setTop(header.getView());
-
-        Footer footer= new Footer();
-        root.setBottom(footer.getView());
+        VBox content = new VBox(20);
+        content.getStyleClass().add("home-content");
+        content.setAlignment(Pos.CENTER);
 
 
         try (FileReader reader = new FileReader("Resources/data/home.json")) {
@@ -55,17 +45,16 @@ public class HomePage {
             paragraph.setMaxWidth(600);
             paragraph.setStyle("-fx-font-size: 16px;");
 
-            VBox content = new VBox(20);
-            content.setAlignment(Pos.CENTER);
+
             content.getChildren().addAll(title,heroImage,paragraph);
 
-            root.setCenter(content);
+
         } catch (IOException e) {
             Label error = new Label("Could not load Homepage");
-            root.getChildren().add(error);
+            content.getChildren().add(error);
 
 
         }
-        return root;
+        return content;
     }
 }

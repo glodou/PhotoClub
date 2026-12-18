@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.sql.Statement;
 
-import java.sql.Connection;
+
 
 public class Database {
     private static final String URL= "jdbc:sqlite:photo_club.db";
