@@ -50,6 +50,18 @@ The application also provides administrative functionality for viewing registere
 4. Add the required libraries and dependencies.
 5. Run the `Main.java` file.
 
+## 🎨 Design & Branding
+
+The visual identity of PhotoClub "Kadro" was created as part of this project.
+
+- Original logo designed by Gloria Doudou using Figma.
+- Custom typography using Cormorant Garamond.
+- Photography-inspired logo concept incorporating a camera lens into the letter "O".
+- Custom color palette and interface styling.
+
+![Original Kadro Logo](design/kadro-logo.png)
+
+
 ## 👩‍💻 Author
 
 Developed by **Gloria Doudou**  
