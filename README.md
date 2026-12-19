@@ -62,6 +62,18 @@ The visual identity of PhotoClub "Kadro" was created as part of this project.
 ![Original Kadro Logo](design/kadro-logo.png)
 
 
+## 📸 Application Screenshots
+
+### Home Page
+![Home Page](screenshots/photoclub.jpg)
+
+### Register / Login
+![Register and Login](screenshots/photoclubRegister.jpg)
+
+### Admin Members
+![Admin Members](screenshots/admin.jpg)
+
+
 ## 👩‍💻 Author
 
 Developed by **Gloria Doudou**  
